@@ -1,7 +1,7 @@
 // lib/formatColor.tsx
 
 const COLORS: Record<string, string> = {
-  "@d7": "bg-amber-700 text-yellow-200 px-1.5 py-0.5 rounded font-bold",
+  "d7@": "bg-amber-700 text-yellow-200 px-1.5 py-0.5 rounded font-bold",
   // ===== กลุ่มสีส้ม / แดง / เบอร์กันดี =====
   "cosmic orange": "text-orange-600 font-bold",
   "คอสมิกออเรนจ์": "text-orange-600 font-bold",
