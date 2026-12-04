@@ -1,7 +1,7 @@
 // lib/formatColor.tsx
 
 const COLORS: Record<string, string> = {
-  "d7@": "bg-amber-700 text-yellow-200 px-1.5 py-0.5 rounded font-bold",
+  "d7@": "text-amber-500 font-bold",
   // ===== กลุ่มสีส้ม / แดง / เบอร์กันดี =====
   "cosmic orange": "text-orange-600 font-bold",
   "คอสมิกออเรนจ์": "text-orange-600 font-bold",
@@ -80,21 +80,21 @@ const COLORS: Record<string, string> = {
   "เหลือง": "text-yellow-500 font-bold",
 
   // ===== กลุ่มสีเงิน / ขาว / ไทเทเนียม =====
-  "natural titanium": "text-stone-600",
-  "ไทเทเนียมธรรมชาติ": "text-stone-600",
-  "polaris titanium": "text-slate-600",
-  "white titanium": "text-zinc-600",
-  "ไทเทเนียมขาว": "text-zinc-600",
-  "cloud white": "text-slate-600",
-  "star white": "text-slate-600",
+  "natural titanium": "text-stone-600 font-bold",
+  "ไทเทเนียมธรรมชาติ": "text-stone-600 font-bold",
+  "polaris titanium": "text-slate-600 font-bold",
+  "white titanium": "text-zinc-600 font-bold",
+  "ไทเทเนียมขาว": "text-zinc-600 font-bold",
+  "cloud white": "text-slate-600 font-bold",
+  "star white": "text-slate-600 font-bold",
   "titanium": "text-stone-600 font-bold",
   "ไทเทเนียม": "text-stone-600 font-bold",
-  "silver": "text-zinc-600",
-  "ซิลเวอร์": "text-zinc-600",
-  "เงิน": "text-zinc-600",
-  "white": "text-white bg-slate-300 px-1 rounded",
-  "White": "text-white bg-slate-300 px-1 rounded",
-  "ขาว": "text-white text- bg-slate-300 px-1 rounded",
+  "silver": "text-zinc-600 font-bold",
+  "ซิลเวอร์": "text-zinc-600 font-bold",
+  "เงิน": "text-zinc-600 font-bold",
+  "white": "text-blck font-bold",
+  "White": "text-blck font-bold",
+  "ขาว": "text-blck font-bold",
 
   // ===== กลุ่มสีดำ / เทาเข้ม =====
   "black titanium": "text-neutral-900 font-bold",
