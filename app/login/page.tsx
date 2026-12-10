@@ -10,6 +10,7 @@ import {
 import { Input } from "@/components/ui/input"
 import { Spinner } from "@/components/ui/spinner";
 import { toast } from "@/components/ui/toast";
+import { motion } from "motion/react";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
@@ -35,7 +36,7 @@ const page = () => {
         toast.add({ type: "success", description: `เข้าใช้งานสาขา ${data.branch_name}` });
         route.push(`/home`)
       } else {
-        toast.add({type: "error", description: "ID สาขาไม่ถูกต้อง"})
+        toast.add({ type: "error", description: "ID สาขาไม่ถูกต้อง" })
       }
     } catch (error) {
       toast.add({ type: "error", description: "เกิดข้อผิดพลาดฝั่ง use client" });
@@ -47,11 +48,11 @@ const page = () => {
 
   return (
     <div className="login-bg flex flex-col min-h-screen items-center justify-center">
-    {/* <LabelBackground /> */}
       <div className="mb-10 items-center flex flex-col">
         <h1 className="text-4xl font-bold"><span className="text-yellow-500">Easy</span> Label Print</h1>
       </div>
-      <div className="border p-6 w-90 rounded-2xl bg-white">
+      <motion.div initial={{ opacity: 0, scale: 0 }}
+        animate={{ opacity: 1, scale: 1 }} className="border p-6 w-90 rounded-2xl bg-white">
         <div className="flex flex-col justify-center items-center">
           <p>กรุณากรอก ID สาขาครับ</p>
           <Field>
@@ -75,7 +76,7 @@ const page = () => {
             <hr className="w-full text-black" />
           </footer>
         </div>
-      </div>
+      </motion.div>
     </div>
   )
 }
