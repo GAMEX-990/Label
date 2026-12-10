@@ -1,5 +1,5 @@
 "use client";
-import LabelBackground from "@/components/bg/LabelBackground";
+import LabelBackground from "@/components/bg/ClickEffect";
 import { Button } from "@/components/ui/button";
 import {
   Field,
