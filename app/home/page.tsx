@@ -416,7 +416,7 @@ export default function Home() {
           ) : (
             <main className="max-w-7xl mx-auto sm:pt-3 print:p-0 print:m-0 print:max-w-none">
               <div className="mb-2 text-gray-400 flex items-center gap-4 print:hidden">
-                <p>วันที่: {new Date(product[0].createdAt).toLocaleDateString("en-CA")}</p>
+                <p>วันที่: {new Date(product[product.length - 1].updatedAt).toLocaleDateString("en-CA")}</p>
               </div>
               <div className="flex gap-2 mb-4 print:hidden">
                 {polist.map((poNum, index) => (

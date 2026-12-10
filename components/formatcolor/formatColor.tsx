@@ -213,6 +213,7 @@ const COLORS: Record<string, string> = {
   "คาร์บอนเกรย์": "text-gray-700 font-bold",
   "กราไฟต์เกรย์": "text-zinc-700 font-bold",
   "ไททันเกรย์": "text-stone-600 font-bold",
+  "feather gray": "text-stone-600 font-bold",
 
   // ===== สีของ Vivo (เพิ่มต่อจากรายการเดิมได้เลย) =====
 
@@ -229,6 +230,7 @@ const COLORS: Record<string, string> = {
   "vibrant orange": "text-orange-600 font-bold",
   "ซันเซ็ตออเรนจ์": "text-orange-600 font-bold",
   "burgundy red": "text-rose-800 font-bold",
+  "burgundy night": "text-rose-800 font-bold",
   "crimson red": "text-red-700 font-bold",
   "mocha brown": "text-amber-900 font-bold",
   "มอคค่าบราวน์": "text-amber-900 font-bold",
@@ -243,6 +245,8 @@ const COLORS: Record<string, string> = {
   "cosmic purple": "text-purple-700 font-bold",
   "mystic purple": "text-purple-700 font-bold",
   "lotus purple": "text-purple-500 font-bold",
+  "phantom purple": "text-purple-500 font-bold",
+  "starwish purple": "text-purple-600 font-bold",
   "berry purple": "text-fuchsia-700 font-bold",
   "bloom pink": "text-pink-500 font-bold",
   "บลูมพิงก์": "text-pink-500 font-bold",
@@ -250,10 +254,12 @@ const COLORS: Record<string, string> = {
   "ซากุระพิงก์": "text-pink-400 font-bold",
   "pearl pink": "text-pink-400 font-bold",
   "โรสพิงก์": "text-pink-500 font-bold",
+  "cloud pink": "text-pink-500 font-bold",
   "พีชพิงก์": "text-rose-400 font-bold",
 
   // กลุ่มสีฟ้า / น้ำเงิน
   "wave blue": "text-blue-600 font-bold",
+  "haze blue": "text-blue-600 font-bold",
   "เวฟบลู": "text-blue-600 font-bold",
   "breeze blue": "text-sky-500 font-bold",
   "starry blue": "text-blue-700 font-bold",
@@ -265,6 +271,7 @@ const COLORS: Record<string, string> = {
   "crystal blue": "text-sky-500 font-bold",
   "อควาบลู": "text-cyan-600 font-bold",
   "กลาเซียร์บลู": "text-sky-600 font-bold",
+  "spring blue": "text-sky-600 font-bold",
 
   // กลุ่มสีเขียว
   "lotus green": "text-emerald-600 font-bold",
@@ -275,6 +282,8 @@ const COLORS: Record<string, string> = {
   "matcha green": "text-lime-700 font-bold",
   "wilderness green": "text-emerald-800 font-bold",
   "peacock green": "text-teal-700 font-bold",
+  "Wander Green": "text-emerald-400 font-semibold",
+  "wander green": "text-emerald-400 font-semibold",
   "aqua green": "text-teal-500 font-bold",
   "เอเมอรัลด์กรีน": "text-emerald-600 font-bold",
   "เจดกรีน": "text-emerald-600 font-bold",
@@ -293,7 +302,11 @@ const COLORS: Record<string, string> = {
   "platinum silver": "text-zinc-600 font-bold",
   "flowing silver": "text-zinc-600 font-bold",
   "aura silver": "text-zinc-600 font-bold",
-  "เพิร์ลไวท์": "text-slate-600  font-bold",
+  "เพิร์ลไวท์": "text-slate-600 font-bold",
+  "Vast Gray": "text-slate-600 font-bold",
+  "vast gray": "text-slate-600 font-bold",
+  "summit platinum": "text-orange-200 font-bold",
+  "titanium gold": "text-amber-600 font-bold",
 
   // กลุ่มสีดำ / เทา
   "meteor black": "text-neutral-900 font-bold",
@@ -311,7 +324,9 @@ const COLORS: Record<string, string> = {
   "velvet black": "text-neutral-900 font-bold",
   "nebula gray": "text-gray-700 font-bold",
   "slate gray": "text-slate-700 font-bold",
+  "starry gray": "text-slate-700 font-bold",
   "storm gray": "text-gray-700 font-bold",
+  "pearl silver": "text-gray-700 font-bold",
   "metallic gray": "text-zinc-700 font-bold",
   "สเปซแบล็ค": "text-neutral-900 font-bold",
   "ไทเทเนียมเกรย์": "text-stone-600 font-bold",
@@ -337,6 +352,7 @@ const COLORS: Record<string, string> = {
   "ไทเทเนียมพิงก์โกลด์": "text-rose-500 font-bold",
   "titanium violet": "text-violet-700 font-bold",
   "ไทเทเนียมไวโอเล็ต": "text-violet-700 font-bold",
+  "awesome lavender": "text-violet-700 font-bold",
   "cobalt violet": "text-indigo-700 font-bold",
   "โคบอลต์ไวโอเล็ต": "text-indigo-700 font-bold",
   "awesome violet": "text-violet-600 font-bold",
@@ -365,6 +381,8 @@ const COLORS: Record<string, string> = {
   "เนวี่": "text-blue-900 font-bold",
   "blue black": "text-slate-900 font-bold",
   "บลูแบล็ค": "text-slate-900 font-bold",
+  "DARK BLUE": "text-blue-900 font-bold",
+  "dark blue": "text-blue-900 font-bold",
   "light blue": "text-sky-500 font-bold",
 
   // กลุ่มสีเขียว / มิ้นต์ / มะนาว
@@ -409,20 +427,22 @@ const COLORS: Record<string, string> = {
   "titanium gray": "text-stone-600 font-bold",
   "moonstone gray": "text-slate-600 font-bold",
   "marble gray": "text-gray-600 font-bold",
+  "awesome gray": "text-gray-600 font-bold",
 
   // ===== สีของ Honor (เพิ่มต่อจากรายการเดิมได้เลย) =====
 
   // กลุ่มสีเขียว / เขียวอมฟ้า
   "สเปราต์กรีน": "text-green-600 font-bold",
-  "cyan lake": "text-teal-600 font-bold",
+  "cyan lake": "text-gray-500 font-bold",
   "ไซแอนเลค": "text-teal-600 font-bold",
   "island teal": "text-teal-600 font-bold",
 
   // กลุ่มสีส้ม / ทอง / น้ำตาล
   "ซันไรส์ออเรนจ์": "text-orange-600 font-bold",
   "แอมเบอร์โกลด์": "text-amber-600 font-bold",
-  "desert gold": "text-amber-700 font-bold",
-  "เดเซิร์ตโกลด์": "text-amber-700 font-bold",
+  "reddish brown": "text-red-800 font-bold",
+  "desert gold": "text-orange-200 font-bold",
+  "เดเซิร์ตโกลด์": "text-orange-200 font-bold",
 
   // กลุ่มสีม่วง / ชมพู
   "titanium purple": "text-purple-700 font-bold",
@@ -441,6 +461,7 @@ const COLORS: Record<string, string> = {
   // กลุ่มสีดำ / เทา
   "เวลเว็ตแบล็ค": "text-neutral-900 font-bold",
   "meteor gray": "text-gray-700 font-bold",
+  "lunar grey": "text-gray-700 font-bold",
 
   // ===== สีของ Tecno (เพิ่มต่อจากรายการเดิมได้เลย) =====
 
@@ -529,11 +550,13 @@ const COLORS: Record<string, string> = {
   "magic gold": "text-amber-600 font-bold",
   "racing orange": "text-orange-600 font-bold",
   "เรซซิ่งออเรนจ์": "text-orange-600 font-bold",
+  "thermo orange": "text-orange-600 font-bold",
   "fiery red": "text-red-600 font-bold",
 
   // กลุ่มสีม่วง / ชมพู
   "fantasy purple": "text-purple-600 font-bold",
   "แฟนตาซีเพอร์เพิล": "text-purple-600 font-bold",
+  "quiet violet": "text-purple-400 font-bold",
 
   // กลุ่มสีฟ้า / น้ำเงิน / เขียวอมฟ้า
   "palm blue": "text-blue-600 font-bold",
@@ -541,6 +564,7 @@ const COLORS: Record<string, string> = {
   "horizon blue": "text-sky-600 font-bold",
   "ฮอไรซันบลู": "text-sky-600 font-bold",
   "racing blue": "text-blue-700 font-bold",
+  "cloudline blue": "text-blue-700 font-bold",
   "เรซซิ่งบลู": "text-blue-700 font-bold",
   "sapphire cyan": "text-cyan-600 font-bold",
   "แซฟไฟร์ไซแอน": "text-cyan-600 font-bold",
@@ -558,6 +582,7 @@ const COLORS: Record<string, string> = {
   "chroma silver": "text-zinc-600 font-bold",
   "โครมาซิลเวอร์": "text-zinc-600 font-bold",
   "starlit silver": "text-zinc-600 font-bold",
+  "silver dancer": "text-zinc-600 font-bold",
   "โพลาร์ไวท์": "text-slate-600 font-bold",
 
   // กลุ่มสีดำ / เทา
@@ -573,6 +598,7 @@ const COLORS: Record<string, string> = {
   "shadow black": "text-neutral-900 font-bold",
   "starfall black": "text-neutral-900 font-bold",
   "ออบซิเดียนแบล็ค": "text-neutral-900 font-bold",
+  "night pulse": "text-neutral-900 font-bold",
   "submariner gray": "text-slate-700 font-bold",
 
   // ===== สีของ OPPO (เพิ่มต่อจากรายการเดิมได้เลย) =====
@@ -766,6 +792,44 @@ const COLORS: Record<string, string> = {
   "ไซโคลน": "text-zinc-800 font-bold",
   "metal gray": "text-gray-700 font-bold",
   "เมทัลเกรย์": "text-gray-700 font-bold",
+
+  //รวมมิตรสี
+  // ===== สีเพิ่มเติมทั้งหมด (Samsung / vivo / HONOR) =====
+
+// กลุ่มสีดำ / เทา / เงิน
+"voyage black": "text-neutral-900 font-bold",
+"glossy black": "text-neutral-900 font-bold",
+"satin black": "text-neutral-900 font-bold",
+"cosmos black": "text-neutral-900 font-bold",
+"dust black": "text-neutral-900 font-bold",
+"moonlit black": "text-neutral-900 font-bold",
+"awesome charcoal": "text-zinc-800 font-bold",
+"ultra graphite": "text-zinc-800 font-bold",
+"velvet gray": "text-zinc-600 font-bold",
+
+// กลุ่มสีขาว (ปรับเฉดเทาอมฟ้าให้อ่านชัดบนกระดาษขาว)
+"feather white": "text-slate-500 font-bold",
+"sunny white": "text-stone-500 font-bold",
+
+// กลุ่มสีน้ำเงิน / ฟ้า / เขียวน้ำทะเล
+"tidal blue": "text-blue-700 font-bold",
+"sky cyan": "text-cyan-600 font-bold",
+"jade cyan": "text-teal-600 font-bold",
+
+// กลุ่มสีเขียว
+"marrs green": "text-teal-700 font-bold",
+"pistachio": "text-lime-600 font-bold",
+
+// กลุ่มสีม่วง / ชมพู
+"light violet": "text-violet-500 font-bold",
+"awesome pink": "text-pink-600 font-bold",
+"light pink": "text-pink-500 font-bold",
+
+// กลุ่มสีทอง / ส้ม / แดง / น้ำตาล
+"auspicious gold": "text-amber-600 font-bold",
+"dune gold": "text-amber-600 font-bold",
+"coral red": "text-rose-600 font-bold",
+"ancora red": "text-red-700 font-bold",
 };
 
 // เรียงจากคำยาวไปสั้นอัตโนมัติ และ Escape อักขระพิเศษอย่างวงเล็บ ()
