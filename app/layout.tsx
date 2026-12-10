@@ -4,6 +4,7 @@ import "./globals.css";
 import { Toaster } from "@/components/ui/toast";
 import LabelBackground from "@/components/bg/ClickEffect";
 import StarTrailEffect from "@/components/bg/StarTrailEffect";
+import SnowfallBackground from "@/components/bg/SnowfallBackground";
 
 // const geistSans = Geist({
 //   variable: "--font-geist-sans",
