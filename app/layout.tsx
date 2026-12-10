@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, K2D } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toast";
+import LabelBackground from "@/components/bg/LabelBackground";
 
 // const geistSans = Geist({
 //   variable: "--font-geist-sans",
@@ -31,7 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${K2d.variable} font-k2d-name h-full antialiased`}
     >
       <Toaster/>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col"><div className="print:hidden"><LabelBackground /></div>{children}</body>
     </html>
   );
 }

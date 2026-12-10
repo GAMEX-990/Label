@@ -1,4 +1,5 @@
 "use client";
+import LabelBackground from "@/components/bg/LabelBackground";
 import { Button } from "@/components/ui/button";
 import {
   Field,
@@ -46,10 +47,11 @@ const page = () => {
 
   return (
     <div className="login-bg flex flex-col min-h-screen items-center justify-center">
+    {/* <LabelBackground /> */}
       <div className="mb-10 items-center flex flex-col">
         <h1 className="text-4xl font-bold"><span className="text-yellow-500">Easy</span> Label Print</h1>
       </div>
-      <div className="border p-6 w-90 rounded-2xl">
+      <div className="border p-6 w-90 rounded-2xl bg-white">
         <div className="flex flex-col justify-center items-center">
           <p>กรุณากรอก ID สาขาครับ</p>
           <Field>
