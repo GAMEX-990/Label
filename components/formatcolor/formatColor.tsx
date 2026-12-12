@@ -815,6 +815,10 @@ const COLORS: Record<string, string> = {
 "tidal blue": "text-blue-700 font-bold",
 "sky cyan": "text-cyan-600 font-bold",
 "jade cyan": "text-teal-600 font-bold",
+"chill green": "text-green-700 font-bold",
+"peach fuzz": "text-yellow-400 font-bold",
+"pale amber": "text-amber-300 font-bold",
+"afterglow pink": "text-pink-300 font-blod",
 
 // กลุ่มสีเขียว
 "marrs green": "text-teal-700 font-bold",

@@ -379,7 +379,7 @@ export default function Home() {
               <div className={`${product.length === 0 ? "hidden" : "flex gap-x-2"}`}>
                 <Button id="label-print-area" onClick={handlePrint} disabled={product.length === 0} variant="outline">PrintLabel <Printer /></Button>
                 <Select value={String(tsize)} onValueChange={(val) => gettextsize(Number(val))} disabled={product.length === 0} items={textsize}>
-                  <SelectTrigger className="w-full max-w-48">
+                  <SelectTrigger className="w-full max-w-48 cursor-pointer">
                     <p className="flex items-center gap-1 text-black">ขนาด <SelectValue placeholder="เลือกขนาด" /> px</p>
                   </SelectTrigger>
                   <SelectContent>
