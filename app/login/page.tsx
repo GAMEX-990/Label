@@ -64,7 +64,7 @@ const page = () => {
                   <FieldDescription>
                     <span className="text-yellow-500">Tips: </span>เพื่อให้ระบบสามารถดึงข้อมูลได้แม่นยำขึ้น <span className="text-blue-500">"ขออภัยในความไม่สะดวกนะครับ"</span>
                   </FieldDescription>
-                  <Button disabled={loding} type="submit">{loding ? <div className="flex items-center"><Spinner /> กำลังเข้าสู่ระบบ...</div> : <div>เข้าสู้ระบบ</div>}</Button>
+                  <Button disabled={loding} type="submit">{loding ? <div className="flex items-center"><Spinner /> กำลังเข้าสู่ระบบ...</div> : <div>เข้าสู่ระบบ</div>}</Button>
                 </Field>
               </form>
             </FieldGroup>

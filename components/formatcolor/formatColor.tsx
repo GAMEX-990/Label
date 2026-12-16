@@ -810,6 +810,7 @@ const COLORS: Record<string, string> = {
 // กลุ่มสีขาว (ปรับเฉดเทาอมฟ้าให้อ่านชัดบนกระดาษขาว)
 "feather white": "text-slate-500 font-bold",
 "sunny white": "text-stone-500 font-bold",
+"silvery gray": "text-gray-600 font-bold",
 
 // กลุ่มสีน้ำเงิน / ฟ้า / เขียวน้ำทะเล
 "tidal blue": "text-blue-700 font-bold",
@@ -826,6 +827,7 @@ const COLORS: Record<string, string> = {
 
 // กลุ่มสีม่วง / ชมพู
 "light violet": "text-violet-500 font-bold",
+"twilight violet": "text-violet-500 font-bold",
 "awesome pink": "text-pink-600 font-bold",
 "light pink": "text-pink-500 font-bold",
 
