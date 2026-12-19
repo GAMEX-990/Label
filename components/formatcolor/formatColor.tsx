@@ -836,6 +836,7 @@ const COLORS: Record<string, string> = {
 "dune gold": "text-amber-600 font-bold",
 "coral red": "text-rose-600 font-bold",
 "ancora red": "text-red-700 font-bold",
+"dawn purple": "text-purple-600 font-bold",
 };
 
 // เรียงจากคำยาวไปสั้นอัตโนมัติ และ Escape อักขระพิเศษอย่างวงเล็บ ()
