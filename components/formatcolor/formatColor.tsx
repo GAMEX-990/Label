@@ -85,16 +85,16 @@ const COLORS: Record<string, string> = {
   "polaris titanium": "text-slate-600 font-bold",
   "white titanium": "text-zinc-600 font-bold",
   "ไทเทเนียมขาว": "text-zinc-600 font-bold",
-  "cloud white": "text-slate-600 font-bold",
-  "star white": "text-slate-600 font-bold",
+  "cloud white": "text-[#ebebeb] font-bold",
+  "star white": "text-[#ebebeb] font-bold",
   "titanium": "text-stone-600 font-bold",
   "ไทเทเนียม": "text-stone-600 font-bold",
   "silver": "text-zinc-600 font-bold",
   "ซิลเวอร์": "text-zinc-600 font-bold",
   "เงิน": "text-zinc-600 font-bold",
-  "white": "text-blck font-bold",
-  "White": "text-blck font-bold",
-  "ขาว": "text-blck font-bold",
+  "white": "text-[#ebebeb] font-bold",
+  "White": "text-[#ebebeb] font-bold",
+  "ขาว": "text-[#ebebeb] font-bold",
 
   // ===== กลุ่มสีดำ / เทาเข้ม =====
   "black titanium": "text-neutral-900 font-bold",
@@ -190,13 +190,13 @@ const COLORS: Record<string, string> = {
   "titan silver": "text-zinc-600 font-bold",
   "chrome silver": "text-zinc-600 font-bold",
   "liquid silver": "text-slate-600 font-bold",
-  "moonlight white": "text-slate-600 font-bold",
-  "pearl white": "text-slate-600 font-bold",
-  "polar white": "text-slate-600 font-bold",
-  "arctic white": "text-slate-600 font-bold",
+  "moonlight white": "text-[#ebebeb] font-bold",
+  "pearl white": "text-[#ebebeb] font-bold",
+  "polar white": "text-[#ebebeb] font-bold",
+  "arctic white": "text-[#ebebeb] font-bold",
   "กลาเซียร์ซิลเวอร์": "text-slate-600 font-bold",
   "มูนไลท์ซิลเวอร์": "text-zinc-600 font-bold",
-  "มูนไลท์ไวท์": "text-slate-600 font-bold",
+  "มูนไลท์ไวท์": "text-[#ebebeb] font-bold",
 
   // กลุ่มสีดำ / เทา
   "midnight black": "text-neutral-900 font-bold",
@@ -536,6 +536,8 @@ const COLORS: Record<string, string> = {
   "starfall gray": "text-gray-700 font-bold",
   "สตาร์ฟอลเกรย์": "text-gray-700 font-bold",
   "titanium grey": "text-stone-600 font-bold",
+  "titanium blue": "text-blue-200 font-bold",
+  "dive blue": "text-[#526eb7] font-bold",
 
   // ===== สีของ Infinix (เพิ่มต่อจากรายการเดิมได้เลย) =====
 
@@ -645,7 +647,7 @@ const COLORS: Record<string, string> = {
   // กลุ่มสีเงิน / ขาว (ใส่พื้นหลังอ่อนให้อ่านชัดบนป้ายขาว)
   "opal white": "text-slate-600 font-bold",
   "โอปอลไวท์": "text-slate-600 font-bold",
-  "pop white": "text-slate-600 font-bold",
+  "pop white": "text-[#ebebeb] font-bold",
   "ป๊อปไวท์": "text-slate-600 font-bold",
   "aurora white": "text-slate-600 font-bold",
   "ออโรร่าไวท์": "text-slate-600 font-bold",
@@ -808,8 +810,8 @@ const COLORS: Record<string, string> = {
 "velvet gray": "text-zinc-600 font-bold",
 
 // กลุ่มสีขาว (ปรับเฉดเทาอมฟ้าให้อ่านชัดบนกระดาษขาว)
-"feather white": "text-slate-500 font-bold",
-"sunny white": "text-stone-500 font-bold",
+"feather white": "text-[#ebebeb] font-bold",
+"sunny white": "text-[#ebebeb] font-bold",
 "silvery gray": "text-gray-600 font-bold",
 
 // กลุ่มสีน้ำเงิน / ฟ้า / เขียวน้ำทะเล
@@ -837,6 +839,9 @@ const COLORS: Record<string, string> = {
 "coral red": "text-rose-600 font-bold",
 "ancora red": "text-red-700 font-bold",
 "dawn purple": "text-purple-600 font-bold",
+"lunar titanium": "text-slate-600 font-bold",
+"celestial purple": "text-purple-300 font-bold",
+"feather purple": "text-purple-400 font-bold",
 };
 
 // เรียงจากคำยาวไปสั้นอัตโนมัติ และ Escape อักขระพิเศษอย่างวงเล็บ ()
